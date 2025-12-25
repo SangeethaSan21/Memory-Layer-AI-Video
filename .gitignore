@@ -1,8 +1,3 @@
-# Reference documents (not part of project)
-ai_video_memory.txt
-prd.md
-AI Video Memory_ Problem and Solutions.docx
-
 # Python
 __pycache__/
 *.py[cod]
@@ -24,8 +19,9 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-.venv/
+MANIFEST
 venv/
+env/
 ENV/
 
 # Node
@@ -34,42 +30,42 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+.next/
+out/
+dist/
 
 # Environment
 .env
 .env.local
 .env.*.local
 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+data/memory/*
+!data/memory/.gitkeep
+data/assets/*
+!data/assets/.gitkeep
+data/ollama_models/*
+!data/ollama_models/.gitkeep
+
 # Docker
 docker-compose.override.yml
 
-# Logs
-logs/
-*.log
+# OS
+.DS_Store
+Thumbs.db
 
 # Testing
+.pytest_cache/
 .coverage
 htmlcov/
-.pytest_cache/
 
-# Models (large files)
-*.safetensors
-*.ckpt
-*.bin
-models/
+# Logs
+*.log
+logs/
